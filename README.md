@@ -25,4 +25,21 @@ A general calendar was created and connected to the campaign dataset for time in
 ![](https://github.com/Melladeb/My-Training-Githtub/blob/main/Flight%20Analysis_1.png)
 
 
-**Total ads spent by months**
+### Total ads spent by months
+![](https://github.com/Melladeb/My-Training-Githtub/blob/main/Flight_OTP.png)
+
+From the graph, 56% of the total flights were arrived on time while 44% of the total filghts were delayed. The 56% accounted for around 6 out of every 10 flights arrived early while the rest 4 out of every 10 arrived late or delayed.
+
+### Insight 2
+
+### Insight 3
+
+
+## Recommendation
+
+- hhhhhhhhhhhhhhhh
+
+
+
+
+
