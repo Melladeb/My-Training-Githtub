@@ -22,6 +22,7 @@ The data cleaning and transformation processes taken to get the data into a good
 A general calendar was created and connected to the campaign dataset for time intelligence analysis.
 
 ## Insight and Findings
+![](https://github.com/Melladeb/My-Training-Githtub/blob/main/Flight%20Analysis_1.png)
 
 
 **Total ads spent by months**
